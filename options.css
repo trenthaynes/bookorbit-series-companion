@@ -1,0 +1,56 @@
+:root {
+  font: 16px/1.5 system-ui,sans-serif;
+  color-scheme: light dark;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 640px;
+  padding: 2rem;
+  margin: auto;
+}
+h1 {
+  font-size: 1.65rem;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin: 1.5rem 0 .4rem;
+}
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .7rem;
+  font: inherit;
+}
+button {
+  font: inherit;
+  padding: .55rem .9rem;
+  cursor: pointer;
+}
+a {
+  color: #3987dc;
+}
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .7rem;
+  font: inherit;
+}
+.checkbox {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+}
+.checkbox input {
+  width: auto;
+  margin: 0;
+}
+.checkbox + p {
+  font-size: .9rem;
+}
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+}

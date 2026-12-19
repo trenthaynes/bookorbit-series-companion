@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Series Companion settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <h1>Series Companion settings</h1>
+      <form id="server-settings"><h2>BookOrbit server</h2>
+<label for="server-url">Server address</label><input id="server-url" type="url" required autocomplete="off" spellcheck="false" placeholder="https://books.example.com">
+<p>Connect to let Series Companion display checklists and update counts on your BookOrbit server. A local HTTP connection is unencrypted.</p>
+<button type="submit">Connect server</button> <button type="button" id="disconnect-server">Disconnect</button>
+<p id="server-state" role="status"></p></form>
+      <h2>Hardcover</h2>
+      <p>Connect to Hardcover to browse its series catalog. Your token needs read:catalog permission. Your API token is stored locally in this browser profile and sent to Hardcover along with your series searches and catalog lookups.</p>
+      <p><a href="https://hardcover.app/account/api" target="_blank" rel="noopener noreferrer">Get a Hardcover API token</a></p>
+      <form
+        id="settings"><label for="token">Hardcover API token</label><input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your token"><p id="state" role="status"></p><div><button type="submit">Save token</button> <button type="button" id="test">Test connection</button> <button type="button" id="remove">Remove token</button></div></form>
+      <form
+        id="language-settings"><h2>Language defaults</h2><label for="default-language">Default language for new searches</label><select id="default-language"><option value="all">All languages</option><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="nl">Dutch</option><option value="ja">Japanese</option><option value="zh">Chinese</option><option value="ko">Korean</option><option value="other">Another language…</option></select><div id="other-language-wrap" hidden><label for="other-language">Language code</label><input id="other-language" type="text" maxlength="3" autocomplete="off" spellcheck="false" placeholder="For example, sv"><p>Enter a two- or three-letter language code used by Hardcover.</p></div><label class="checkbox"><input id="include-unknown" type="checkbox"> Include entries with unknown language</label><p>Defaults apply to newly opened search results. Saved checklists reopen as saved. You can change filters in the panel for any search.</p><button type="submit">Save language defaults</button><p id="language-state" role="status"></p></form>
+      <p>Checks are stored locally in this browser profile. Removing the token does not erase them.</p>
+    </main>
+    <script src="server.js"></script>
+    <script src="local-config.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
